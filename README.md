@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.png" alt="nxo.cc – we help you build Discord bots" width="100%" />
+
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=C9CDD6&center=true&vCenter=true&width=640&lines=%3E+pip+install+discord.py;%3E+npm+install+discord.js;%3E+python+main.py;Online+as+nxo.cc+%E2%9C%93;New+here+%E2%80%94+and+here+to+help." alt="Typing intro" />
 
